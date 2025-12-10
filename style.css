@@ -1,0 +1,171 @@
+img {
+  height: auto;
+  width: 272px;
+  margin: 0 auto;
+  display: block;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  
+  background-color: #FF8800;
+  color: #FFFFFF;
+  font-size: 14pt;
+  cursor: pointer;
+  text-shadow: 1px 1px #000;
+}
+
+.blinker {
+  margin-top: 30px;
+  
+  text-align: center;
+  font-size: 16pt;
+  color: #66DDFD;
+  text-shadow: 1px 1px #000;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% {
+    opacity: 1;
+  }
+  25%, 75% {
+    opacity: 0.5;
+  }
+}
+
+html {
+  height: 100%;
+  width: 100%;
+  
+  font-family: "Boogaloo", sans-serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  
+  background-color: #E87254;
+}
+
+h1 {
+  text-shadow: #000000 0 0 3px;
+  color: #FF8800;
+  font-size: 48pt;
+}
+
+footer table th {
+  font-size: 14pt;
+  font-weight: normal;
+  font-variant: small-caps;
+}
+
+.title {
+  color: #0000FF;
+}
+
+header, footer {
+  text-align: center;
+}
+
+hr {
+  border: 1px #000000 dashed;
+}
+
+footer table {
+  width: 90%;
+  margin: auto;
+}
+
+h3 {
+  color: #FFFFFF;
+  font-size: 4pt;
+}
+
+a {
+  color: #66DDFD;
+  text-shadow: #000000 0 0 2px;
+}
+
+div.content table.calendar {
+  width: 85%;
+  margin: auto;
+  
+  border: 1px #000000 solid;
+}
+
+div.content table.calendar td {
+  height: 100px;
+  width: 14%;
+  
+  border: 1px #000000 solid;
+  background-color: #FFFFFF;
+}
+
+div.content table.calendar .other-month {
+  background-color: #000000;
+}
+
+a[href="index.html"] {
+  text-decoration: none;
+}
+
+.date {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.event-important, .event-sale, .event-closed, .event-generic, .noevent {
+  padding: 5px;
+  display: block;
+  
+  border-radius: 2px;
+}
+
+.event-important {
+  background-color: #3F9136;
+}
+
+.event-sale {
+  background-color: #E0E000;
+}
+
+.event-closed {
+  background-color: #EE0000;
+}
+
+.event-generic {
+  background-color: #00ACE0;
+}
+
+.noevent {
+  background-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+.wrong-price {
+  text-decoration: line-through;
+}
+
+.right-price {
+  color: #FFFF00;
+}
+
+div.content table.menu {
+  width: 90%;
+  margin: auto;
+  
+  border: 1px #000000 solid;
+  border-collapse: collapse;
+}
+
+div.content table.menu th, div.content table.menu td {
+  border-bottom: 1px #000000 solid;
+}
+
+div.content table.menu th {
+  font-size: 18pt;
+}

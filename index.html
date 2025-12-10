@@ -6,48 +6,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Boogaloo&display=swap" rel="stylesheet" />
     <link rel="icon" href="favicon.png" />
-    <style>
-      img {
-        display: block;
-        width: 272px;
-        height: auto;
-        margin: 0 auto;
-      }
-      button {
-        background-color: #FF8800;
-        color: #FFFFFF;
-        font-size: 14pt;
-        border: none;
-        padding: 10px 20px;
-        border-radius: 8px;
-        cursor: pointer;
-        text-shadow: 1px 1px #000;
-        margin-top: 10px;
-      }
-      div.blinker {
-        text-align: center;
-        font-size: 16pt;
-        color: #66DDFD;
-        text-shadow: 1px 1px #000;
-        margin-top: 30px;
-        animation: blink 1s infinite;
-      }
-      @keyframes blink {0%, 50%, 100% {opacity: 1;} 25%, 75% {opacity: 0.5;}}
-      html {font-family: "Boogaloo", sans-serif; width: 100%; height: 100%;}
-      body {background-color: #E87254; width: 100%; height: 100%;}
-      h1 {text-shadow: #000000 0 0 3px; color: #FF8800; font-size: 48pt;}
-      footer table th {font-size: 14pt; font-weight: normal; font-variant: small-caps;}
-      span {color: #0000FF;}
-      header, footer {text-align: center;}
-      hr {border: 1px #000000 dashed;}
-      footer table {margin: auto; width: 90%;}
-      h3 {color: #FFFFFF; font-size: 4pt;}
-      a {color: #66DDFD; text-shadow: #000000 0 0 2px;}
-    </style>
+    <link href="style.css" rel="stylesheet" />
   </head>
   <body>
     <header>
-      <h1>P<span>i</span>zza <span>P</span>l<span>anet</span></h1>
+      <a href="index.html"><h1>P<span class="title">i</span>zza <span class="title">P</span>l<span class="title">anet</span></h1></a>
       <h3>This is for a school project and should not be taken seriously.</h3>
       <hr />
     </header>
@@ -60,7 +23,7 @@
         <h2 style="color:#FFDD00; text-shadow: 1px 1px #000;">Special of the Week</h2>
         <p style="font-size:16pt; color:#FFFFFF;">Moon Crater Pizza</p>
         <p style="font-size:14pt; color:#FFFFFF;">Extra cheesy, topped in pepperoni cups, a sprinkle of stardust, and guaranteed to make your taste buds orbit!</p>
-        <button onclick="alert('Sorry, we are still preparing the menu!');">View Menu</button>
+        <a href="menu.html"><button>View Menu</button></a>
       </div>
       <div class="blinker">Coming Soon to Andy's Toolbox!</div>
     </div>
@@ -73,9 +36,9 @@
           <th>More Info</th>
         </tr>
         <tr>
-          <td><a href="https://example.com">Menu</a></td>
-          <td><a href="https://example.com">Email Us</a></td>
-          <td><a href="https://app.schoolinks.com/course-catalog/my-district/course-offerings/a25553ff-f1f6-4eaf-b173-cbcf632d5dd8/Business#B300F1">Class</a></td>
+          <td><a href="menu.html">Menu</a></td>
+          <td><a href="mailto:zthoersten@stu.naperville203.org">Email Us</a></td>
+          <td><a href="calendar.html">Events</a></td>
         </tr>
         <tr>
           <td><a href="https://example.com">Order Online</a></td>
